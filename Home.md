@@ -1,7 +1,7 @@
 <img width="756" height="66" alt="title" src="https://github.com/user-attachments/assets/5b191c29-0802-4f6a-94f2-69c70095e424" />
 
 <details>
-<summary>Fakemon!</summary>
+<summary>Implemented Fakemon!</summary>
 
   Woolipup & Lupelt
   ==================================
