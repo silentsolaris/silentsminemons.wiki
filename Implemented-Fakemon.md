@@ -7,6 +7,8 @@
   Woolipup: Normal - Found in fields and mountains!
   Lupelt: Normal - Evolves from Woolipup at Lv. 24!
 
+  Ability: Wound Licker - At the end of every turn this Pokémon licks the wounds of its partner, which slowly and steadily recovers its HP.
+
   Inspired by the Minecraft Sheep & Wolf
   ```
 
@@ -22,6 +24,9 @@
   Nitkick: Fighting - Found in savannas and deserts!
   Anonkey: Fighting/Dark - Evolves from Nitkick at Lv. 35!
 
+  Ability: Anarchist - This Pokémon's Sp. Def is raised but prevents the use of status moves
+  Move: Chaos Kick - The user kicks the target to tear down all they've built. Removes all of the target's stat changes.
+
   Inspired by the Minecraft Donkey
   ```
 
@@ -36,6 +41,8 @@
   Rock/??? - Near Trail Ruins and Jungle Temples!
   Interact with a Feather, Honey Bottle, Candle or Oxeye Daisy to change forms!
 
+  Ability: Fragmentation - Scatters stealth rock at the feet of the opposing team when the Pokémon takes damage from physical moves.
+
   Inspired by the Minecraft Pottery System & Parrot
   ```
 
@@ -47,8 +54,10 @@
 <img width="522" height="406" alt="bruitalshivor" src="https://github.com/user-attachments/assets/3a53e37e-004d-48e3-b523-d750fb52c63d" />
 
   ```
-  Bruital : Ice/Poison - Found on Icebergs or Caves in snowy biomes!
-  Shivor : Ice/Poison - Evolves from Bruital at Lv. 40!
+  Bruital: Ice/Poison - Found on Icebergs or Caves in snowy biomes!
+  Shivor: Ice/Poison - Evolves from Bruital at Lv. 40!
+
+  Ability: Toxic Body - Making contact with this Pokémon has a chance to badly poison the attacker.
 
   Inspired by the Minecraft Polar Bear
   ```
@@ -64,6 +73,8 @@
   Sewsand: Ground/Fairy - Evolves from Dromadust at Lv. 26!
   Cuddelavee: Ground/Fairy - Evolves from Sewsand at Lv. 38!
 
+  Move: Padded Blow - The user slams the target with a muffling fabric. The target's ability is now suppressed.
+
   Inspired by the Minecraft Camel Husk
   ```
   
@@ -76,6 +87,8 @@
 
   ```
   Ice/Fighting - Near Igloos and Snow Villages!
+
+  Ability: Frost Fist - This Pokémon's punching moves have a chance to freeze.
 
   Inspired by the Minecraft Snow Golem
   ```
@@ -90,6 +103,9 @@
   ```
   Pumkid : Grass - Near pumpkins and Villages!
   Gallagourd : Grass/Steel - Evolves from Pumpkid using an Iron Chestplate!
+
+  Ability: Heroism - This Pokémon's moves are dynamically boosted the more damaged this Pokémon is.
+  Move: All or Nothing - The user heroically slams the target with their steely body. This also damages the user quite a lot.
 
   Inspired by the Minecraft Pumpkin & Iron Golem
   ```
@@ -106,6 +122,8 @@
   Cluckenstein: Normal/Electric - Evolves from Icken at Lv. 25!
   Reanderthral: Ghost/Electric - Evolves from Cluckenstein after 200 Recoil Damage!
 
+  Ability: Determination - When this Pokémon would be knocked out, it is instead left with 1 HP. However, it immediately faints once the current turn is over.
+
   This Fakemon (Reanderthral) is planned to have a Mega Evolution!
 
   Inspired by the Minecraft Chicken and Zombie
@@ -120,6 +138,8 @@
 
   ```
   Poison/Fairy - Near Witch Huts!
+
+  Move: Mishap - The user spills a strange brew on the target to confuse it. However, this also sharply raises the target’s Speed stat.
 
   This Fakemon is planned to have a Mega Evolution!
 
@@ -138,6 +158,9 @@
   ```
   Poison/Dark - Near Shipwrecks and found in warm oceans!
 
+  Ability: Neurotoxin - Pokémon poisoned by the user's moves will also have their Speed stat lowered.
+  Move: Plunder - Steals the target's stat boosts.
+
   Inspired by the Minecraft Vex
   ```
 
@@ -153,6 +176,8 @@
   ```
   Ghost/Fairy - Near Shipwrecks and found in cold oceans!
 
+  Ability: Siren's Call - The Pokémon draws in all Ghost-type moves. Instead of taking damage from them, its Sp. Def stat is boosted.
+
   Inspired by the Minecraft Allay
   ```
 
@@ -166,6 +191,8 @@
 
   ```
   Grass - Found in Swamps!
+
+  Ability: Appetite - When this Pokémon eats a berry, it transforms into its Obese form. (Currently not visual)
 
   This line is planned to have a Unique Form!
 
@@ -182,6 +209,9 @@
   ```
   Ghost/Flying - Near Ruins, Found in Deserts and a bonus around Beds!
 
+  Ability: Dream Catcher - The Pokémon feeds on the dreams of the Pokémon it damages, healing HP equal to a fraction of the damage dealt
+  Move: The user reaches into the target's dreams. This may also put the target asleep. This move's power is doubled if the target is already asleep.
+
   Inspired by the Minecraft Phantom & Mob Vote loser Vulture
   ```
   
@@ -197,6 +227,12 @@
   Ivorice: Ghost/Ice - Evolves from Bowne using an Ice Stone!
   Musheteer: Ghost/Grass - Evolves from Bowne in a Mushroom Biome!
 
+  Moves:
+
+  Frost Bolt - The user fires a crossbow bolt of ice at the target's weak points. This may leave the target paralyzed.
+
+  Blunder Powder - The user fires a muddy musket ball at the target. The spore powder damages Pokémon next to the target as well and may leave them poisoned.
+
   (Remodels of Ivorice/Musheteer coming soon!)
 
   Inspired by the Minecraft Skeleton, Stray & Bogged!
@@ -211,6 +247,9 @@
 
   ```
   Ghost/Poison - Evolves from Bowne using a Netherite Ingot!
+
+  Ability: Withering - The Pokémon's damaging Poison-type moves ignore immunities.
+  Move: Soulfire Blade - The user slashes the target with a blade of soulfire. This may leave the target with a burn.
 
   This Fakemon is planned to have a Mega Evolution!
 
