@@ -106,6 +106,8 @@
   Cluckenstein: Normal/Electric - Evolves from Icken at Lv. 25!
   Reanderthral: Ghost/Electric - Evolves from Cluckenstein after 200 Recoil Damage!
 
+  This Fakemon (Reanderthral) is planned to have a Mega Evolution!
+
   Inspired by the Minecraft Chicken and Zombie
   ```
   
@@ -118,6 +120,8 @@
 
   ```
   Poison/Fairy - Near Witch Huts!
+
+  This Fakemon is planned to have a Mega Evolution!
 
   Inspired by the Minecraft Cat & Witch
   ```
@@ -163,6 +167,8 @@
   ```
   Grass - Found in Swamps!
 
+  This line is planned to have a Unique Form!
+
   Inspired by the Minecraft Frog & Slime
   ```
   
@@ -205,6 +211,8 @@
 
   ```
   Ghost/Poison - Evolves from Bowne using a Netherite Ingot!
+
+  This Fakemon is planned to have a Mega Evolution!
 
   Inspired by the Minecraft Wither Skeleton & Wither
   ```
