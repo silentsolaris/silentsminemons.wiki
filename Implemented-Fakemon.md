@@ -171,7 +171,7 @@
   
   Serasea
   ==================================
-<img width="672" height="433" alt="serasea" src="https://github.com/user-attachments/assets/de70b291-76ea-4b98-86b5-ecec4bc91027" />
+<img width="462" height="249" alt="serasea" src="https://github.com/user-attachments/assets/96fbb7a2-5820-4168-86c3-81dce3343ddb" />
 
   ```
   Ghost/Fairy - Near Shipwrecks and found in cold oceans!
