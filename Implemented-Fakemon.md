@@ -57,13 +57,34 @@
   Bruital: Ice/Poison - Found on Icebergs or Caves in snowy biomes!
   Shivor: Ice/Poison - Evolves from Bruital at Lv. 40!
 
-  Ability: Toxic Body - Making contact with this Pokémon has a chance to badly poison the attacker.
+  Ability: Toxic Blade - Slicing Moves have a change to badly poison their target.
 
   Inspired by the Minecraft Polar Bear
   ```
   
   ==================================
  
+
+  Prodifry, Seavior & Salsei
+  ==================================
+<img width="613" height="398" alt="prodifryline" src="https://github.com/user-attachments/assets/558f6ff5-7956-43ab-bc00-7ebd4a6c1515" />
+
+  ```
+  Prodifry : Water/Fighting - Found in Rivers and Oceans!
+  Seavior : Water/Fighting - Evolves from Prodifry at Lv. 25!
+  Salsei : Water/Fighting - Evolves from Seavior with high Friendship!
+
+  Ability : Mentor - Attacking moves requiring a charge, used by the Pokémon and its allies, occur in a single turn instead.
+  Moves :
+  Absolute Strike - In this two-turn attack, the user centers itself and boosts its Sp. Def stat, then attacks the target on the next turn.
+  Riptide - Charges on first turn, attacks on second. On hit, makes the target incapable of using the same move twice in a row.
+
+  Inspired by the Minecraft Salmon
+  ```
+  
+  ==================================
+
+
   Dromadust, Sewsand & Cuddelavee
   ==================================
 <img width="692" height="300" alt="dromadustlineshowcase" src="https://github.com/user-attachments/assets/7e9937e3-7bca-4844-b28d-e10c1668318b" />
@@ -139,6 +160,7 @@
   ```
   Poison/Fairy - Near Witch Huts!
 
+  Ability : Mortar - Powers up bomb & bullet moves.
   Move: Mishap - The user spills a strange brew on the target to confuse it. However, this also sharply raises the target’s Speed stat.
 
   This Fakemon is planned to have a Mega Evolution!
@@ -233,7 +255,7 @@
 
   Blunder Powder - The user fires a muddy musket ball at the target. The spore powder damages Pokémon next to the target as well and may leave them poisoned.
 
-  (Remodels of Ivorice/Musheteer coming soon!)
+  Wisp Wisk - The user fires a bullet of spectral energy. This may lower the target's attack.
 
   Inspired by the Minecraft Skeleton, Stray & Bogged!
   ```
@@ -249,7 +271,7 @@
   Ghost/Poison - Evolves from Bowne using a Netherite Ingot!
 
   Ability: Withering - The Pokémon's damaging Poison-type moves ignore immunities.
-  Move: Soulfire Blade - The user slashes the target with a blade of soulfire. This may leave the target with a burn.
+  Move: Soulfire Blade - The user slashes the target with a blade of soulfire. If the target is poisoned it is burned instead. This may leave a target without a status with a burn.
 
   This Fakemon is planned to have a Mega Evolution!
 
