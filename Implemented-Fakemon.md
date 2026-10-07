@@ -265,7 +265,7 @@
   
   Withereign
   ==================================
-<img width="421" height="494" alt="withereign" src="https://github.com/user-attachments/assets/fc8bed8b-b2db-4176-8e57-1c0d325af584" />
+<img width="547" height="495" alt="withereign" src="https://github.com/user-attachments/assets/f15c8656-e026-499f-93d3-4c580b994d44" />
 
   ```
   Ghost/Poison - Evolves from Bowne using a Netherite Ingot!
