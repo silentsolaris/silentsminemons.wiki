@@ -17,7 +17,7 @@
 
   Nitkick & Anonkey
   ==================================
-<img width="578" height="456" alt="nitkickanonkey" src="https://github.com/user-attachments/assets/19d04332-443c-45b8-963d-36be9378b609" />
+<img width="606" height="473" alt="nitkickline" src="https://github.com/user-attachments/assets/88952a96-5f7b-4d57-b6b3-d9af36e19003" />
 
   
   ```
@@ -58,6 +58,7 @@
   Shivor: Ice/Poison - Evolves from Bruital at Lv. 40!
 
   Ability: Toxic Blade - Slicing Moves have a change to badly poison their target.
+  Move: Cleave - The user snuffs makes a wide swipe its blade toward opposing Pokémon. This also lowers their Speed stats.
 
   Inspired by the Minecraft Polar Bear
   ```
@@ -116,6 +117,27 @@
 
   
   ==================================
+
+
+  Jesteratus
+  ==================================
+<img width="418" height="392" alt="jesteratus" src="https://github.com/user-attachments/assets/028cb2a8-93b6-4dd2-b79b-027346e7d006" />
+
+  ```
+  Steel/Fairy - Near Trial Chambers & Copper Blocks!
+
+  Ability: 
+  Oxidize - Takes less damage from Water & Electric-Type attacks, and, when hit by these moves, the Pokémon gains an aura of healing.
+  Time Warp - Once per battle, if Trick Room is active when this Pokémon enters the field, its Speed is harshly lowered and renews the Trick Room's timer.
+
+ Move: Overcharge - The user overcharges its joints, battering the target. If its partner is an Electric-type, a random stat of that Pokémon is raised. Cannot be used twice in a row.
+
+  Inspired by the Minecraft Copper Golem
+  ```
+
+  
+  ==================================
+
 
   Pumpkid & Gallagourd
   ==================================
@@ -276,6 +298,24 @@
   This Fakemon is planned to have a Mega Evolution!
 
   Inspired by the Minecraft Wither Skeleton & Wither
+  ```
+  
+  ==================================
+
+
+  Cerebug, Directick & Iotlander
+  ==================================
+<img width="547" height="495" alt="withereign" src="https://github.com/user-attachments/assets/f15c8656-e026-499f-93d3-4c580b994d44" />
+
+  ```
+  Bug/Psychic - Found in Warped Forests & The End
+
+  Ability: Brainworm - The Pokémon adds the Psychic type to any attacker that makes direct contact with it.
+  Move: Fester - The user feasts on the target's natural energies. This move always hits and raises the user's Attack if the target is a Psychic, Dark or Grass-type after attacking.
+
+  This Fakemon is planned to have a Mega Evolution!
+
+  Inspired by the Minecraft Endermite
   ```
   
   ==================================
