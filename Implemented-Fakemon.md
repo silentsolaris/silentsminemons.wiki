@@ -305,7 +305,7 @@
 
   Cerebug, Directick & Iotlander
   ==================================
-<img width="547" height="495" alt="withereign" src="https://github.com/user-attachments/assets/f15c8656-e026-499f-93d3-4c580b994d44" />
+<img width="585" height="394" alt="cerebugline" src="https://github.com/user-attachments/assets/8f82b75c-356c-4bc0-b5b5-e5ebb93b3a3d" />
 
   ```
   Bug/Psychic - Found in Warped Forests & The End
