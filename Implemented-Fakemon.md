@@ -217,7 +217,7 @@
 <img width="370" height="407" alt="siphosail" src="https://github.com/user-attachments/assets/0abb918f-bbc4-498c-a8ac-cf5b62c0ac48" />
   
   ```
-  Poison/Dark - Near Shipwrecks and found in warm oceans!
+  Water/Poison - Near Shipwrecks and found in warm oceans!
 
   Ability: Neurotoxin - Pokémon poisoned by the user's moves will also have their Speed stat lowered.
   Move: Plunder - Steals the target's stat boosts.
