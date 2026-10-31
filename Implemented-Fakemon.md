@@ -144,7 +144,7 @@
 <img width="588" height="382" alt="pumpkidgallagourd" src="https://github.com/user-attachments/assets/023cd1b3-98e9-4fd4-9046-7732d3c5bebc" />
 
   ```
-  Pumkid : Grass - Near pumpkins and Villages!
+  Pumpkid : Grass - Near pumpkins and Villages!
   Gallagourd : Grass/Steel - Evolves from Pumpkid using an Iron Chestplate!
 
   Ability: Heroism - This Pokémon's moves are dynamically boosted the more damaged this Pokémon is.
@@ -156,6 +156,23 @@
   
   ==================================
  
+  Pumpkit & Gallowgourd
+  ==================================
+<img width="627" height="401" alt="pumpkitgallowgourd" src="https://github.com/user-attachments/assets/8afaa226-7e4c-4ee5-869d-a7d409a2347b" />
+
+  ```
+  Pumpkit : Dark - Near pumpkins and Illager Structures!
+  Gallowgourd : Dark/Steel - Evolves from Pumpkid using an Iron Axe!
+
+  Ability: Executionner- This Pokémon's moves are dynamically boosted the more damaged the target is.
+  Move: Splintered Axe - When the target faints to this move, set up 2 layers of spikes.
+
+  Inspired by the Minecraft Ocelot & Vindicator
+  ```
+
+  
+  ==================================
+
   Icken, Cluckenstein & Reanderthral
   ==================================
 <img width="688" height="478" alt="ickenlineshowcase" src="https://github.com/user-attachments/assets/4ba7f72f-71e0-494f-9471-948440e126c2" />
